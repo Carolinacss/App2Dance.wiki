@@ -1,0 +1,1 @@
+O desenvolvimento do aplicativo esta sendo bastante desafiador, mas com resultados muitos satisfatórios, utilizamos diversas referencias tanto em documentos oficiais do Flutter a redes sociais. O app não esta completo, mas 50% já foi feito, houve alterações de layout para facilidade na usabilidade e retiradas de informações "desnecessárias".
